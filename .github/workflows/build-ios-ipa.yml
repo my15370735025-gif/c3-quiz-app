@@ -1,0 +1,64 @@
+name: Build iOS IPA
+
+on:
+  push:
+    branches:
+      - main
+      - master
+  workflow_dispatch:
+
+jobs:
+  build-ios-ipa:
+    runs-on: macos-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Install npm dependencies
+        run: npm ci
+
+      - name: Verify question bank and run unit tests
+        run: |
+          node scripts/verify-questions.mjs
+          npm run test
+
+      - name: Build web bundle
+        run: npm run build
+
+      - name: Sync Capacitor iOS and install CocoaPods
+        run: |
+          npx cap sync ios
+          cd ios/App && pod install
+
+      - name: Build unsigned iOS Release app
+        run: |
+          xcodebuild \
+            -workspace ios/App/App.xcworkspace \
+            -scheme App \
+            -configuration Release \
+            -sdk iphoneos \
+            -derivedDataPath ios/build \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGN_IDENTITY="" \
+            build
+
+      - name: Package Payload/App.app into C3Quiz-unsigned.ipa
+        run: |
+          mkdir -p ipa-output/Payload
+          cp -R ios/build/Build/Products/Release-iphoneos/App.app ipa-output/Payload/
+          cd ipa-output
+          zip -r -y ../C3Quiz-unsigned.ipa Payload
+
+      - name: Upload C3Quiz-unsigned.ipa artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: C3Quiz-unsigned-ipa
+          path: C3Quiz-unsigned.ipa

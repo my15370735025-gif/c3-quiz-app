@@ -1,0 +1,9 @@
+node_modules/
+dist/
+dev-dist/
+.DS_Store
+*.log
+ios/App/build/
+ios/App/Pods/
+ios/App/App/public/
+.vite/

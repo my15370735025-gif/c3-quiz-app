@@ -1,0 +1,350 @@
+{
+  "generatedAt": "2026-12-05T09:06:47.538Z",
+  "sourcePdf": "C:\\Users\\Legion\\Desktop\\C3类题库.pdf",
+  "totalPages": 741,
+  "totalQuestions": 2965,
+  "counts": {
+    "single": 1852,
+    "multiple": 616,
+    "judge": 497
+  },
+  "noticeQuestionsCount": 50,
+  "anomalies": [
+    {
+      "id": 30,
+      "type": "single",
+      "sectionIndex": 30,
+      "reason": "non_letter_answer",
+      "rawAnswer": "将电缆线捆扎好后再放在地面上"
+    },
+    {
+      "id": 84,
+      "type": "single",
+      "sectionIndex": 84,
+      "reason": "non_letter_answer",
+      "rawAnswer": "25米"
+    },
+    {
+      "id": 137,
+      "type": "single",
+      "sectionIndex": 137,
+      "reason": "non_letter_answer",
+      "rawAnswer": "卸料平台无条件的拆除，禁止使用"
+    },
+    {
+      "id": 215,
+      "type": "single",
+      "sectionIndex": 215,
+      "reason": "single_option_only"
+    },
+    {
+      "id": 254,
+      "type": "single",
+      "sectionIndex": 254,
+      "reason": "non_letter_answer",
+      "rawAnswer": "宿舍内兼做伙房"
+    },
+    {
+      "id": 317,
+      "type": "single",
+      "sectionIndex": 317,
+      "reason": "single_option_only"
+    },
+    {
+      "id": 347,
+      "type": "single",
+      "sectionIndex": 347,
+      "reason": "non_letter_answer",
+      "rawAnswer": "设备三级箱设在5米外的二级箱旁"
+    },
+    {
+      "id": 547,
+      "type": "single",
+      "sectionIndex": 547,
+      "reason": "non_letter_answer",
+      "rawAnswer": "工程三轮车可以载人、载货"
+    },
+    {
+      "id": 558,
+      "type": "single",
+      "sectionIndex": 558,
+      "reason": "non_letter_answer",
+      "rawAnswer": "可以使用电瓶斗车载人"
+    },
+    {
+      "id": 566,
+      "type": "single",
+      "sectionIndex": 566,
+      "reason": "non_letter_answer",
+      "rawAnswer": "消火栓的最大保护半径不应大于200m"
+    },
+    {
+      "id": 593,
+      "type": "single",
+      "sectionIndex": 593,
+      "reason": "non_letter_answer",
+      "rawAnswer": "脚手架剪刀撑扣件连接方式错误"
+    },
+    {
+      "id": 653,
+      "type": "single",
+      "sectionIndex": 653,
+      "reason": "single_option_only"
+    },
+    {
+      "id": 658,
+      "type": "single",
+      "sectionIndex": 658,
+      "reason": "non_letter_answer",
+      "rawAnswer": "1.2米"
+    },
+    {
+      "id": 667,
+      "type": "single",
+      "sectionIndex": 667,
+      "reason": "non_letter_answer",
+      "rawAnswer": "2.5米"
+    },
+    {
+      "id": 672,
+      "type": "single",
+      "sectionIndex": 672,
+      "reason": "non_letter_answer",
+      "rawAnswer": "临边区域无防护措施"
+    },
+    {
+      "id": 722,
+      "type": "single",
+      "sectionIndex": 722,
+      "reason": "single_option_only"
+    },
+    {
+      "id": 770,
+      "type": "single",
+      "sectionIndex": 770,
+      "reason": "non_letter_answer",
+      "rawAnswer": "安全警示标志"
+    },
+    {
+      "id": 781,
+      "type": "single",
+      "sectionIndex": 781,
+      "reason": "single_option_only"
+    },
+    {
+      "id": 795,
+      "type": "single",
+      "sectionIndex": 795,
+      "reason": "non_letter_answer",
+      "rawAnswer": "在旁边监督工人继续作业"
+    },
+    {
+      "id": 843,
+      "type": "single",
+      "sectionIndex": 843,
+      "reason": "single_option_only"
+    },
+    {
+      "id": 915,
+      "type": "single",
+      "sectionIndex": 915,
+      "reason": "non_letter_answer",
+      "rawAnswer": "继续旁站工人作业"
+    },
+    {
+      "id": 926,
+      "type": "single",
+      "sectionIndex": 926,
+      "reason": "single_option_only"
+    },
+    {
+      "id": 1015,
+      "type": "single",
+      "sectionIndex": 1015,
+      "reason": "non_letter_answer",
+      "rawAnswer": "2"
+    },
+    {
+      "id": 1065,
+      "type": "single",
+      "sectionIndex": 1065,
+      "reason": "non_letter_answer",
+      "rawAnswer": "分类存放"
+    },
+    {
+      "id": 1093,
+      "type": "single",
+      "sectionIndex": 1093,
+      "reason": "non_letter_answer",
+      "rawAnswer": "报废处理"
+    },
+    {
+      "id": 1099,
+      "type": "single",
+      "sectionIndex": 1099,
+      "reason": "single_option_only"
+    },
+    {
+      "id": 1111,
+      "type": "single",
+      "sectionIndex": 1111,
+      "reason": "non_letter_answer",
+      "rawAnswer": "仓库存放气瓶不需要安装防震圈"
+    },
+    {
+      "id": 1138,
+      "type": "single",
+      "sectionIndex": 1138,
+      "reason": "non_letter_answer",
+      "rawAnswer": "企业标识和形象标志"
+    },
+    {
+      "id": 1189,
+      "type": "single",
+      "sectionIndex": 1189,
+      "reason": "non_letter_answer",
+      "rawAnswer": "登高车升空作业时可以水平行走"
+    },
+    {
+      "id": 1224,
+      "type": "single",
+      "sectionIndex": 1224,
+      "reason": "single_option_only"
+    },
+    {
+      "id": 1281,
+      "type": "single",
+      "sectionIndex": 1281,
+      "reason": "non_letter_answer",
+      "rawAnswer": "5"
+    },
+    {
+      "id": 1283,
+      "type": "single",
+      "sectionIndex": 1283,
+      "reason": "non_letter_answer",
+      "rawAnswer": "1.25:1"
+    },
+    {
+      "id": 1312,
+      "type": "single",
+      "sectionIndex": 1312,
+      "reason": "single_option_only"
+    },
+    {
+      "id": 1345,
+      "type": "single",
+      "sectionIndex": 1345,
+      "reason": "single_option_only"
+    },
+    {
+      "id": 1390,
+      "type": "single",
+      "sectionIndex": 1390,
+      "reason": "non_letter_answer",
+      "rawAnswer": "叉车可以进行长距离货物运输"
+    },
+    {
+      "id": 1409,
+      "type": "single",
+      "sectionIndex": 1409,
+      "reason": "non_letter_answer",
+      "rawAnswer": "6"
+    },
+    {
+      "id": 1429,
+      "type": "single",
+      "sectionIndex": 1429,
+      "reason": "non_letter_answer",
+      "rawAnswer": "工具袋"
+    },
+    {
+      "id": 1433,
+      "type": "single",
+      "sectionIndex": 1433,
+      "reason": "single_option_only"
+    },
+    {
+      "id": 1516,
+      "type": "single",
+      "sectionIndex": 1516,
+      "reason": "single_option_only"
+    },
+    {
+      "id": 1544,
+      "type": "single",
+      "sectionIndex": 1544,
+      "reason": "non_letter_answer",
+      "rawAnswer": "气瓶与动火作业点保持8米距离"
+    },
+    {
+      "id": 1593,
+      "type": "single",
+      "sectionIndex": 1593,
+      "reason": "non_letter_answer",
+      "rawAnswer": "电缆线拖地，应采取绝缘防护措施"
+    },
+    {
+      "id": 1663,
+      "type": "single",
+      "sectionIndex": 1663,
+      "reason": "non_letter_answer",
+      "rawAnswer": "楼梯口、楼梯平台和梯段边防护在支模架拆除后进行搭设"
+    },
+    {
+      "id": 1716,
+      "type": "single",
+      "sectionIndex": 1716,
+      "reason": "single_option_only"
+    },
+    {
+      "id": 1727,
+      "type": "single",
+      "sectionIndex": 1727,
+      "reason": "non_letter_answer",
+      "rawAnswer": "成孔后搭设防护，挂设安全警示牌"
+    },
+    {
+      "id": 1728,
+      "type": "single",
+      "sectionIndex": 1728,
+      "reason": "non_letter_answer",
+      "rawAnswer": "把断路器当电源开关使用"
+    },
+    {
+      "id": 1741,
+      "type": "single",
+      "sectionIndex": 1741,
+      "reason": "non_letter_answer",
+      "rawAnswer": "严禁"
+    },
+    {
+      "id": 1820,
+      "type": "single",
+      "sectionIndex": 1820,
+      "reason": "non_letter_answer",
+      "rawAnswer": "临边防护不足"
+    },
+    {
+      "id": 1830,
+      "type": "single",
+      "sectionIndex": 1830,
+      "reason": "non_letter_answer",
+      "rawAnswer": "用大块旧模板盖住"
+    },
+    {
+      "id": 1836,
+      "type": "single",
+      "sectionIndex": 1836,
+      "reason": "non_letter_answer",
+      "rawAnswer": "管理人员旁站时继续作业"
+    },
+    {
+      "id": 1852,
+      "type": "single",
+      "sectionIndex": 1852,
+      "reason": "non_letter_answer",
+      "rawAnswer": "高挂低用"
+    }
+  ]
+}
