@@ -385,12 +385,10 @@ export const MockExamPage: React.FC<MockExamPageProps> = ({ allQuestions, onBack
         <main className="mx-auto max-w-lg space-y-4 p-4">
           <div
             className={`rounded-2xl p-6 text-center text-white shadow-md ${
-              resultRecord.passed
-                ? 'bg-gradient-to-br from-emerald-500 to-teal-600'
-                : 'bg-gradient-to-br from-rose-500 to-red-600'
+              resultRecord.passed ? 'bg-card-pass' : 'bg-card-fail'
             }`}
           >
-            <div className="inline-flex items-center gap-1.5 rounded-full bg-white/20 px-3 py-1 text-xs font-semibold">
+            <div className="inline-flex items-center gap-1.5 rounded-full bg-glass-white px-3 py-1 text-xs font-semibold">
               {resultRecord.passed ? '成绩合格' : '暂未及格'}
             </div>
             <div className="mt-3 text-5xl font-extrabold tracking-tight">
@@ -402,7 +400,7 @@ export const MockExamPage: React.FC<MockExamPageProps> = ({ allQuestions, onBack
               {resultRecord.totalQuestions} 题
             </p>
 
-            <div className="mt-5 grid grid-cols-3 divide-x divide-white/20 rounded-xl bg-white/15 py-2.5 text-xs">
+            <div className="mt-5 grid grid-cols-3 divide-x divide-white/20 rounded-xl bg-glass-white py-2.5 text-xs">
               <div>
                 <div className="text-base font-bold">{resultRecord.correctCount}</div>
                 <div className="text-white/80">答对</div>

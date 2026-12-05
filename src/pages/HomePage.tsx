@@ -80,9 +80,9 @@ export const HomePage: React.FC<HomePageProps> = ({
   };
 
   return (
-    <div className="min-h-screen bg-[#f5f7fa] pb-10 safe-pb">
+    <div className="min-h-screen bg-[#f5f7fa] pb-12 safe-pb-extra">
       {/* 顶部蓝色驾考宝典风格 Header */}
-      <div className="bg-gradient-to-br from-[#1677ff] to-[#0958d9] px-4 pt-5 pb-16 text-white safe-pt">
+      <div className="bg-hero-blue px-4 pt-5 pb-16 text-white safe-pt">
         <div className="mx-auto max-w-lg">
           <div className="flex items-center justify-between">
             <div>
@@ -92,7 +92,7 @@ export const HomePage: React.FC<HomePageProps> = ({
             <button
               type="button"
               onClick={handleReset}
-              className="inline-flex items-center gap-1 rounded-full bg-white/15 px-3 py-1.5 text-xs font-medium text-white backdrop-blur-sm active:bg-white/25"
+              className="inline-flex items-center gap-1 rounded-full bg-glass-white px-3 py-1.5 text-xs font-medium text-white backdrop-blur-sm active:opacity-80"
             >
               <RotateCcw className="h-3.5 w-3.5" />
               重置进度
@@ -146,9 +146,9 @@ export const HomePage: React.FC<HomePageProps> = ({
           <button
             type="button"
             onClick={() => onStartPractice('sequential', false)}
-            className="flex flex-col items-start justify-between rounded-2xl bg-gradient-to-br from-[#1677ff] to-[#2f54eb] p-4 text-left text-white shadow-md shadow-blue-500/20 transition active:scale-[0.98]"
+            className="flex flex-col items-start justify-between rounded-2xl bg-card-blue p-4 text-left text-white shadow-md shadow-blue-500/20 transition active:scale-[0.98]"
           >
-            <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-white/20">
+            <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-glass-white">
               <Play className="h-5 w-5 fill-white" />
             </div>
             <div className="mt-4">
@@ -162,9 +162,9 @@ export const HomePage: React.FC<HomePageProps> = ({
           <button
             type="button"
             onClick={onStartMockExam}
-            className="flex flex-col items-start justify-between rounded-2xl bg-gradient-to-br from-[#10b981] to-[#059669] p-4 text-left text-white shadow-md shadow-emerald-500/20 transition active:scale-[0.98]"
+            className="flex flex-col items-start justify-between rounded-2xl bg-card-green p-4 text-left text-white shadow-md shadow-emerald-500/20 transition active:scale-[0.98]"
           >
-            <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-white/20">
+            <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-glass-white">
               <Award className="h-5 w-5" />
             </div>
             <div className="mt-4">

@@ -16,3 +16,37 @@
 .safe-pb {
   padding-bottom: env(safe-area-inset-bottom, 0px);
 }
+
+.safe-pb-extra {
+  padding-bottom: calc(env(safe-area-inset-bottom, 0px) + 28px);
+}
+
+/* 兼容全版本 iOS WKWebView 的标准 sRGB 渐变与半透明背景（避免 Tailwind v4 oklab/color-mix 失效变白） */
+.bg-hero-blue {
+  background-color: #1677ff;
+  background-image: linear-gradient(135deg, #1677ff 0%, #0958d9 100%);
+}
+
+.bg-card-blue {
+  background-color: #1677ff;
+  background-image: linear-gradient(135deg, #1677ff 0%, #2f54eb 100%);
+}
+
+.bg-card-green {
+  background-color: #10b981;
+  background-image: linear-gradient(135deg, #10b981 0%, #059669 100%);
+}
+
+.bg-card-pass {
+  background-color: #10b981;
+  background-image: linear-gradient(135deg, #10b981 0%, #0d9488 100%);
+}
+
+.bg-card-fail {
+  background-color: #f43f5e;
+  background-image: linear-gradient(135deg, #f43f5e 0%, #dc2626 100%);
+}
+
+.bg-glass-white {
+  background-color: rgba(255, 255, 255, 0.22);
+}
