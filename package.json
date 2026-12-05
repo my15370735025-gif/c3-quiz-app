@@ -11,6 +11,7 @@
     "parse:pdf": "node scripts/parse-pdf.mjs && node scripts/verify-questions.mjs"
   },
   "dependencies": {
+    "@capacitor/android": "^7.6.11",
     "@capacitor/core": "^7.0.0",
     "@capacitor/ios": "^7.0.0",
     "lucide-react": "^0.511.0",
